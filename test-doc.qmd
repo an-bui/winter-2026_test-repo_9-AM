@@ -1,0 +1,24 @@
+---
+title: "test doc for 9 AM"
+author: "An Bui"
+date: "2026-02-20"
+format: html
+---
+
+# Set up
+
+```{r}
+#| label: packages and data
+
+library(tidyverse) # general use package
+library(lterdatasampler) # package of datasets
+
+
+data(pie_crab) # crab size dataset
+```
+
+
+
+
+
+
